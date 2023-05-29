@@ -1,1 +1,1 @@
-# [Installation](https://github.com/WarceuProject/RemoteWebcam/blob/master/Documentationnstallation.md)
+# [Installation](https://github.com/WarceuProject/RemoteWebcam/blob/master/DocumentationInstallation.md)
